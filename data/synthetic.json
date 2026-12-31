@@ -1,0 +1,64 @@
+{
+  "expectations": [
+    {
+      "id": "TEST-1",
+      "start": "2027-01-10T10:00:00Z",
+      "end": "2027-01-10T10:10:00Z",
+      "event_type": "synthetic-control-check",
+      "max_latency_seconds": 60
+    },
+    {
+      "id": "TEST-2",
+      "start": "2027-01-10T10:00:00Z",
+      "end": "2027-01-10T10:10:00Z",
+      "event_type": "synthetic-control-check",
+      "max_latency_seconds": 60
+    },
+    {
+      "id": "TEST-3",
+      "start": "2027-01-10T10:00:00Z",
+      "end": "2027-01-10T10:10:00Z",
+      "event_type": "synthetic-control-check",
+      "max_latency_seconds": 60
+    },
+    {
+      "id": "TEST-4",
+      "start": "2027-01-10T10:00:00Z",
+      "end": "2027-01-10T10:10:00Z",
+      "event_type": "synthetic-control-check",
+      "max_latency_seconds": 60
+    }
+  ],
+  "events": [
+    {
+      "id": "EV-1",
+      "test": "TEST-1",
+      "kind": "synthetic-control-check",
+      "at": "2027-01-10T10:01:00Z"
+    },
+    {
+      "id": "EV-2",
+      "test": "TEST-2",
+      "kind": "synthetic-control-check",
+      "at": "2027-01-10T10:01:00Z"
+    },
+    {
+      "id": "EV-3",
+      "test": "TEST-3",
+      "kind": "synthetic-control-check",
+      "at": "2027-01-10T10:01:00Z"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "AL-1",
+      "event_id": "EV-1",
+      "at": "2027-01-10T10:01:30Z"
+    },
+    {
+      "id": "AL-2",
+      "event_id": "EV-2",
+      "at": "2027-01-10T10:03:00Z"
+    }
+  ]
+}
